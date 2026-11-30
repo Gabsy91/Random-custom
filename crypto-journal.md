@@ -113,3 +113,58 @@ New entrants flagged as traps: PEARL (listed 2026-11-13, spread 0.70 %), BLESS (
 - 2026-11-30 18:00 Europe/Paris (scheduled reminder). Then 2026-12-10.
 - Earlier if: BTC weekly close < $54,500 (Kraken week closes Wed), VVV fills, a JST order triggers.
 - Catalysts: 2026-11-25 PCE · 2026-12-04 NFP + NIGHT final thaw · 2026-12-06 HYPE unlock · 2026-12-09 FOMC · 2026-12-10 CPI.
+
+---
+
+## 2026-11-30 — REVUE KRAKEN #2 (prompt v2)
+
+### Snapshot (Kraken screenshot 2026-11-30 12:47 UTC, total ≈ $925)
+
+| Asset | Qty | Value | Weight |
+|---|---|---|---|
+| BTC | 0.007332 | $435.36 | 47.1 % |
+| JST | 880.80 | $140.62 | 15.2 % |
+| PAXG | 0.02624 | $95.53 | 10.3 % |
+| TRX | 267.325683 | $79.45 | 8.6 % |
+| ETH | 0.0418 | $69.21 | 7.5 % |
+| HYPE | 0.92076 | $60.27 | 6.5 % |
+| VVV | 1.4706 | $37.30 | 4.0 % (bought ≈ $24.50 avg, above the $23.50/$22 limits) |
+| ADA | 47.094069 | $6.77 | 0.7 % (2nd review still unsold) |
+
+- PAXG trim done (0.01004 sold vs 0.009 planned).
+- Since 2026-11-23: BTC low $57,211 (11-25, after hot core PCE 3.3 %), weekly close 11-25 $60,369 > stop $54,500. VVV high $30.63 (11-26) — TP $29 would have filled if set as an order. JST new 30d high $0.1604, weekly RSI 80. TRX broke the $0.298 triple low.
+- Regime: RISK-OFF. Fed hike ~95 % for 2026-12-09, further hikes priced for January. Record November BTC ETF outflows (~$5–5.8B). USD1 brief depeg. Bitget data hub tools absent (WebSearch fallback).
+
+### Composite scores (on-chain / tokenomics / sentiment / technical / fundamental)
+
+| Token | Score | Notes |
+|---|---|---|
+| HYPE | 64 | 62/71/50/54/81 — keep; Dec 6 unlock size unknown |
+| ETH | 61 | 57/85/45/38/79 — keep, oversold |
+| TRX | 60 | 60/73/55/37/77 — trim on bounce; weekly support $0.296 |
+| NIGHT | 54 | 57/52/50/65/48 — watch only (thaw ends Dec 4, Reserve unlock risk, EU AMLR 2027) |
+| EVAA | 34 | 23/27/44/53/24 — TRAP: TON lending token, +390 % in 24h, FDV/TVL ~85x, spread 0.82 % |
+
+### Trade plan
+
+1. Sell ADA/USD 47.094069 (limit post-only at ask).
+2. JST: cancel stop 440.8 @ $0.12; new stop-loss 440.8 JST @ $0.138. Keep sell 440 @ $0.20.
+3. VVV: limit sell 0.7353 VVV @ $29.50 (real take-profit order).
+4. TRX: limit sell 133 TRX @ $0.316. If weekly close (Wed) < $0.295: sell the remaining 134 TRX.
+
+### Stops and targets (weekly close below / take-profit)
+
+| Asset | Stop | Take-profit |
+|---|---|---|
+| BTC | $54,500 | $69,500 |
+| ETH | $1,500 | $1,870 |
+| HYPE | $55 | $75 |
+| VVV | $18.30 | order 0.7353 @ $29.50 |
+| JST | order 440.8 @ $0.138 | order 440 @ $0.20 |
+| TRX | $0.295 (sell rest) | order 133 @ $0.316 |
+
+### Next review
+
+- 2026-12-07 (after HYPE unlock 12-06, before FOMC 12-09). Reminder already set for 2026-12-10 18:00 Paris.
+- Earlier if: BTC weekly close < $54,500, JST stop/TP or VVV/TRX orders fill, HYPE < $55.
+- Catalysts: 12-02 weekly close · 12-04 NFP + NIGHT final thaw · 12-06 HYPE unlock · 12-09 FOMC · 12-10 CPI · ~01-06 HYPE unlock · late Jan FOMC.
