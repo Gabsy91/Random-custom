@@ -149,7 +149,7 @@ New entrants flagged as traps: PEARL (listed 2026-11-13, spread 0.70 %), BLESS (
 
 1. Sell ADA/USD 47.094069 (limit post-only at ask).
 2. JST: cancel stop 440.8 @ $0.12; new stop-loss 440.8 JST @ $0.138. Keep sell 440 @ $0.20.
-3. VVV: limit sell 0.7353 VVV @ $29.50 (real take-profit order).
+3. VVV: limit sell 0.7353 VVV @ $29.50 (take-profit) + stop-loss 0.7353 VVV @ $20.50 (other half).
 4. TRX: limit sell 133 TRX @ $0.316. If weekly close (Wed) < $0.295: sell the remaining 134 TRX.
 
 ### Stops and targets (weekly close below / take-profit)
@@ -159,7 +159,7 @@ New entrants flagged as traps: PEARL (listed 2026-11-13, spread 0.70 %), BLESS (
 | BTC | $54,500 | $69,500 |
 | ETH | $1,500 | $1,870 |
 | HYPE | $55 | $75 |
-| VVV | $18.30 | order 0.7353 @ $29.50 |
+| VVV | order stop-loss 0.7353 @ $20.50 | order 0.7353 @ $29.50 |
 | JST | order 440.8 @ $0.138 | order 440 @ $0.20 |
 | TRX | $0.295 (sell rest) | order 133 @ $0.316 |
 
