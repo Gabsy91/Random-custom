@@ -168,3 +168,9 @@ New entrants flagged as traps: PEARL (listed 2026-11-13, spread 0.70 %), BLESS (
 - 2026-12-07 (after HYPE unlock 12-06, before FOMC 12-09). Reminder already set for 2026-12-10 18:00 Paris.
 - Earlier if: BTC weekly close < $54,500, JST stop/TP or VVV/TRX orders fill, HYPE < $55.
 - Catalysts: 12-02 weekly close · 12-04 NFP + NIGHT final thaw · 12-06 HYPE unlock · 12-09 FOMC · 12-10 CPI · ~01-06 HYPE unlock · late Jan FOMC.
+
+### Orders confirmed 2026-11-30 13:10 UTC (screenshot)
+
+- VVV stop-loss 0.73531 @ $20.50 · VVV limit sell 0.7353 @ $29.50.
+- JST stop-loss 440.80 @ $0.138 · JST limit sell 440.0038 @ $0.20.
+- Not seen: TRX limit sell 133 @ $0.316 (to place). ADA sale: not confirmed.
