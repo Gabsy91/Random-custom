@@ -174,3 +174,59 @@ New entrants flagged as traps: PEARL (listed 2026-11-13, spread 0.70 %), BLESS (
 - VVV stop-loss 0.73531 @ $20.50 · VVV limit sell 0.7353 @ $29.50.
 - JST stop-loss 440.80 @ $0.138 · JST limit sell 440.0038 @ $0.20.
 - Not seen: TRX limit sell 133 @ $0.316 (to place). ADA sale: not confirmed.
+
+---
+
+## 2026-12-04 — REVUE KRAKEN #3
+
+### Snapshot (Kraken screenshot 2026-12-04 19:29 UTC, total ≈ $826, -10.7 % vs 11-30)
+
+| Asset | Qty | Value | Weight |
+|---|---|---|---|
+| BTC | 0.007332 | $362.42 | 43.9 % |
+| JST | 880.80 | $129.65 | 15.7 % |
+| PAXG | 0.02624 | $98.56 | 11.9 % |
+| TRX | 267.389697 | $72.87 | 8.8 % |
+| ETH | 0.04181 | $64.97 | 7.9 % |
+| HYPE | 0.92091 | $58.50 | 7.1 % |
+| VVV | 0.7353 | $17.05 | 2.1 % (other half stopped out @ $20.50 on 12-03, low $20.27, now $23.06) |
+| USD | 15.16 | $15.16 | 1.8 % |
+| ADA | 47.110684 | $6.41 | 0.8 % (3rd review unsold; quantity grows weekly = Earn rewards active) |
+
+- Market: BTC < $50k first time since Aug 2024 (low $48,813 on 12-04), AI/quantum-encryption fear narrative, Fear & Greed record low, Fed hike ~95 % for 12-09. BTC daily RSI 15, weekly RSI 27.8, Dec 3 volume 6.2x 60d avg (washout). PAXG +2.9 % 7d (hedge working). Post-quantum rotation: ALGO +13 % 7d, NEAR +7 % 7d.
+- Rules: TRX weekly close 12-02 = $0.2911 < $0.295 → sell rule triggered. BTC $54,500 / ETH $1,500 weekly-close stops: next check at close 12-09 (FOMC day).
+
+### Composite scores (on-chain / tokenomics / sentiment / technical / fundamental)
+
+| Token | Score | Notes |
+|---|---|---|
+| NEAR | 58 | 51/71/48/52/68 — candidate; higher lows; post-quantum roadmap |
+| TRX | 57 | 66/69/49/28/74 — rule triggered; sell into bounce |
+| ALGO | 57 | 49/59/65/59/52 — candidate; post-quantum leader, tiny fees |
+| BTC | 53 | 43/81/39/24/80 — capitulation; sell half into bounce, keep core |
+| NIGHT | 49 | 44/43/48/61/48 — skip: ~2.5B unredeemed until ~Mar 2027, EU AMLR risk |
+
+### Trade plan
+
+1. Sell ADA 47.110684 (disable Earn on ADA first if the sale is blocked).
+2. BTC: limit sell 0.003666 BTC @ $54,500 (retest of broken support). If weekly close < $44,000: cancel it and sell 0.003666 at market. Rest = long-term core.
+3. TRX: limit sell 134 TRX @ $0.288 + limit sell 133.389697 TRX @ $0.298.
+4. ALGO/USD: limit buy $15 @ $0.0860 (stop: daily close < $0.0775, TP $0.100).
+5. When TRX sells: NEAR/USD limit buy $25 @ $3.00 (stop: daily close < $2.80, TP $3.50).
+
+### Stops and targets
+
+| Asset | Stop | Take-profit |
+|---|---|---|
+| BTC | weekly close < $44,000 (sell half) | order 0.003666 @ $54,500 |
+| ETH | weekly close < $1,500 (sell half) | $1,870 |
+| HYPE | weekly close < $55 | $75 |
+| JST | order 440.8 @ $0.138 | order 440 @ $0.20 |
+| VVV | weekly close < $18.30 | order 0.7353 @ $29.50 |
+| ALGO | daily close < $0.0775 | $0.100 |
+| NEAR | daily close < $2.80 | $3.50 |
+
+### Next review
+
+- 2026-12-10 18:00 Europe/Paris (reminder set): after weekly close 12-09, FOMC 12-09, CPI 12-10.
+- Earlier if: BTC order fills, TRX sells (place NEAR), HYPE < $55 after 12-06 unlock, JST stop triggers.
