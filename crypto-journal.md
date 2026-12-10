@@ -230,3 +230,16 @@ New entrants flagged as traps: PEARL (listed 2026-11-13, spread 0.70 %), BLESS (
 
 - 2026-12-10 18:00 Europe/Paris (reminder set): after weekly close 12-09, FOMC 12-09, CPI 12-10.
 - Earlier if: BTC order fills, TRX sells (place NEAR), HYPE < $55 after 12-06 unlock, JST stop triggers.
+
+---
+
+## 2026-12-10 — Scheduled check (after FOMC, no screenshot yet)
+
+- Fed 2026-12-09: +25 bp to 4.00–4.25 % (12-0), 2027 median dot 4.6 % (two more hikes). Nov CPI (12-10): not found yet.
+- Flash crash 2026-12-05 ~13h UTC: BTC $40,703, ETH $1,240, HYPE $54.6, NEAR $2.50, JST $0.1323.
+- Weekly close 12-09: BTC $50,430 (> $44,000, no sale), ETH $1,510 (> $1,500, no sale), HYPE $64.36 (> $55). Now (17:01 UTC): BTC $47,582, ETH $1,473, HYPE $62.88, JST $0.1438, TRX $0.2700, VVV $25.15, ALGO $0.0944, NEAR $2.70, PAXG $3,719.
+- Orders (inferred from Kraken lows/highs, to confirm with screenshot): JST stop 440.8 @ $0.138 TRIGGERED (low $0.1323); BTC sell @ $54,500 not filled (high $51,078); TRX sells @ $0.288/$0.298 not filled (high $0.2728); ALGO buy @ $0.0860 not filled (low $0.0882, spike to $0.144 on 12-06); VVV TP @ $29.50 not filled (high $27.19).
+- HYPE 12-06 unlock: Labs unstaked only ~60k HYPE vs 9.92M scheduled (non-event).
+- NEAR plan dropped: fell to $2.50, now below the $2.80 invalidation.
+- Lesson: hard stops got wicked twice (VVV 12-03, JST 12-05). Prefer weekly-close mental stops.
+- Proposed (pending screenshot): JST TP 440 @ $0.20 → $0.165; TRX sells → 134 @ $0.279 + 133.39 @ $0.288; keep BTC @ $54,500, ALGO @ $0.0860, VVV @ $29.50; keep cash.
