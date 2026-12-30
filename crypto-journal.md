@@ -116,6 +116,73 @@ New entrants flagged as traps: PEARL (listed 2026-11-13, spread 0.70 %), BLESS (
 
 ---
 
+## 2026-11-23 — REVUE KRAKEN #2 (evening check, ~22:03 UTC)
+
+### Snapshot (Kraken screenshot, 2026-11-23 22:03 UTC, total ≈ $930)
+
+| Asset | Qty | Value | Weight |
+|---|---|---|---|
+| BTC | 0.007332 | $449.00 | 48.3 % |
+| JST | 880.80 | $128.91 | 13.9 % |
+| PAXG | 0.02624 | $95.06 | 10.2 % |
+| TRX | 267.261934 | $82.72 | 8.9 % |
+| ETH | 0.04179 | $71.93 | 7.7 % |
+| HYPE | 0.92062 | $59.19 | 6.4 % |
+| USD (reserved by VVV buy order) | 36.40 | $36.40 | 3.9 % |
+| ADA | 47.077065 | $6.96 | 0.7 % |
+
+Diff vs review #1:
+- PAXG trim done: sold 0.01004 PAXG (plan was 0.009).
+- ADA sale still NOT executed (2nd time flagged).
+- VVV buy placed as 1.5826 VVV @ $23.00 ($36.40), not @ $22.00 / $40. Not filled (VVV low since placement $24.197).
+- JST orders unchanged; nothing triggered (JST range since #1: $0.1459–0.1468).
+
+### Kraken data (2026-11-23 ~22:10 UTC, api.kraken.com)
+
+| Asset | Price | RSI14 D / W | vs EMA20/50/200 (D) | ATR % D | 30d |
+|---|---|---|---|---|---|
+| BTC | $61,199 | 26.9 / 35.4 | below all | 5.7 | -24.2 % |
+| ETH | $1,719 | 29.8 / 35.9 | below all | 7.2 | -27.0 % |
+| HYPE | $64.14 | 36.1 / 45.9 | below all | 9.1 | -16.3 % |
+| TRX | $0.3092 | 44.4 / 39.2 | below all | 2.0 | -6.0 % |
+| JST | $0.1462 | 56.8 / 75.6 | above all | 2.8 | +3.5 % (Kraken 24h vol only ~$40k) |
+| PAXG | $3,622 | 32.7 / 29.1 | below all | 2.6 | -9.4 % (52w low $3,489.65) |
+| VVV | $24.45 | 56.7 / 59.1 | above all | 10.8 | +1.1 % (7d +20.5 %) |
+| ADA | $0.1474 | 30.5 / 34.3 | below all | 7.4 | -29.1 % |
+
+- 90d daily-return correlation to BTC: ETH 0.93, HYPE 0.58, PAXG 0.54, VVV 0.38, TRX 0.04, JST 0.03. Portfolio 0.94.
+- Scan: 36 Kraken USD pairs ≥ $1.5M/24h; only NIGHT, JST, VVV, DRV positive on 30d. No new candidate beats VVV. Traps: NIGHT (thaw ~Dec 4), DRV (dilution), XMR/ZEC (privacy, EU AMLR), PEPE/PUMP/USELESS (memes), QNT (volume fading, 20d/60d 0.39).
+- Deep dive not rerun: review #1 scores (same day, < 6 h old) reused.
+- Regime: RISK-OFF, oversold (carried from #1; web search found no fresher macro data).
+
+### Trade plan
+
+1. Sell all ADA (47.077065) on ADA/USD, limit post-only @ $0.1475.
+2. Keep VVV buy 1.5826 @ $23.00 (daily EMA20/50 support $22.1–22.4). On fill: sell limit 1.5826 VVV @ $29.00 (TP); stop stays mental.
+3. Nothing else.
+
+### Stops and targets
+
+| Asset | Stop (weekly close below) | Take-profit |
+|---|---|---|
+| BTC | $54,500 | $75,000 |
+| ETH | $1,500 | $2,140 |
+| HYPE | $52 | $80 |
+| VVV | $18.30 | $29.00 |
+| PAXG | $3,450 (new, mental: sell half) | — |
+| TRX | $0.2950 (new, mental) | — |
+| JST | order: stop 440.8 @ $0.12 | order: sell 440 @ $0.20 |
+
+- Max loss if all stops hit ≈ $108 (≈ 11.6 % of wallet); weekly-close stops can gap lower.
+
+### Next review
+
+- 2026-11-30 18:00 Europe/Paris (already scheduled). Then 2026-12-10.
+- Earlier if: VVV fills, a JST order triggers, BTC weekly close < $54,500, PAXG < $3,450.
+- Catalysts: 2026-11-25 PCE · 2026-12-04 NFP + NIGHT thaw · 2026-12-06 HYPE unlock · 2026-12-09 FOMC · 2026-12-10 CPI.
+
+---
+
 ## 2026-11-30 — REVUE KRAKEN #2 (prompt v2)
 
 ### Snapshot (Kraken screenshot 2026-11-30 12:47 UTC, total ≈ $925)
@@ -243,3 +310,74 @@ New entrants flagged as traps: PEARL (listed 2026-11-13, spread 0.70 %), BLESS (
 - NEAR plan dropped: fell to $2.50, now below the $2.80 invalidation.
 - Lesson: hard stops got wicked twice (VVV 12-03, JST 12-05). Prefer weekly-close mental stops.
 - Proposed (pending screenshot): JST TP 440 @ $0.20 → $0.165; TRX sells → 134 @ $0.279 + 133.39 @ $0.288; keep BTC @ $54,500, ALGO @ $0.0860, VVV @ $29.50; keep cash.
+
+---
+
+## 2026-12-30 — REVUE KRAKEN #4
+
+### Snapshot (Kraken screenshot 2026-12-30 ~21:55 UTC, total ≈ $836, -13.1 % since 2026-11-17; BTC -24.6 % over the same period)
+
+| Asset | Qty | Value | Weight |
+|---|---|---|---|
+| BTC | 0.007333 | $356.83 | 42.7 % |
+| USD | 96.67 | $96.67 | 11.6 % |
+| PAXG | 0.02624 | $92.18 | 11.0 % |
+| JST | 440.00 | $81.66 | 9.8 % |
+| TRX | 267.582661 | $76.68 | 9.2 % |
+| ETH | 0.04183 | $65.45 | 7.8 % |
+| HYPE | 0.92223 | $60.37 | 7.2 % |
+| ADA | 47.15356 | $5.82 | 0.7 % (4th review unsold) |
+
+- Confirmed fills: JST stop (440.8, 12-05), VVV take-profit (0.7353 @ $29.50; VVV now $35.5). USD balance matches both.
+- TRX sells were never placed: price reached $0.2943 on 12-24, above both proposed limits, and the quantity is unchanged.
+- MISSED RULES at the 12-16 weekly close: BTC $43,981 (< $44,000) and ETH $1,358.8 (< $1,500) both required selling 50 %. Not executed, no reminder had been set. Price has recovered since (selling would have cost about $22).
+- Benchmark: the untouched 2026-11-17 wallet would be worth ≈ $857 today, i.e. our trades cost ≈ $21 so far (mainly the JST and VVV hard stops).
+- No holding appears in the Kraken delisting notice effective 2027-01-06 (search summary, page itself not opened).
+
+### Regime: RISK-OFF, stabilising
+
+- Fed 4.00–4.25 %; late-January hike odds 77–88 % (secondary sources). Nov CPI 3.7 % y/y. Fear & Greed ~10. BTC ETFs still in outflow, ETH ETFs slightly positive. BTC low since last review: $42,451 (12-16); range high $51,340 (12-25).
+
+### Composite scores (on-chain / tokenomics / sentiment / technical / fundamental)
+
+| Token | Score | Notes |
+|---|---|---|
+| VVV | 65 | 63/65/62/71/62 — emission cuts 01-05, 02-05, 03-05; too extended at market |
+| JST | 59 | 52/70/45/71/57 — RSI 77/80, JustLend TVL -21 % since 10-31, thin book |
+| ALGO | 58 | 52/65/68/63/44 — post-quantum narrative, near-zero fees |
+| CC | 57 | 55/55/52/54/71 — gross emissions ~3.2 % in 60 d; watch |
+| PAXG | 54 | 49/69/50/29/72 — close to its stop |
+| STRK | 49 | 41/37/71/62/36 — trap: 127M unlock 01-15 and 02-15, TVL $36.6M, +139 % in 30 d |
+
+Previous scores still used: HYPE 64, ETH 61 (11-30), TRX 57, BTC 53 (12-04).
+
+### Trade plan (USD pairs, post-only limits)
+
+1. Sell ADA 47.15356 (use Convert if the limit order is refused).
+2. JST: cancel the 440 @ $0.20 order, then sell 220 @ $0.195 and 220 @ $0.215.
+3. TRX: sell 134 @ $0.292.
+4. BTC: keep (or place) sell 0.003666 @ $54,500.
+5. Cancel the old ALGO buy ($15 @ $0.0860) if still open.
+6. Buy VVV $30 @ $30.60.
+7. Buy ALGO $25 @ $0.102.
+
+### Stops (weekly close, Wednesday 23:59 UTC) and targets
+
+| Asset | Stop | Action | Take-profit |
+|---|---|---|---|
+| BTC | $44,000 (do not lower again) | sell half | order @ $54,500 |
+| ETH | $1,500 (do not lower again) | sell half | $1,700 |
+| HYPE | $55 | sell half | $75 |
+| PAXG | $3,450 | sell half | — |
+| JST | $0.165 | cancel orders, sell all | orders @ $0.195 / $0.215 |
+| TRX | $0.267 | sell all | order @ $0.292 |
+| VVV | $27 | sell all | $38 |
+| ALGO | $0.089 | sell all | $0.129 |
+
+- Max loss if every stop is hit at its level ≈ $71 (8.4 %); weekly-close stops can fill lower.
+
+### Next review
+
+- 2027-01-07 (Thursday, after the weekly close and the 01-06 HYPE vesting date).
+- Earlier if: BTC order fills, JST < $0.165, VVV or ALGO buy fills.
+- Catalysts: 01-05 VVV emission cut · 01-06 HYPE vesting · 01-08 US jobs (date to confirm) · 01-13 CPI · 01-15 STRK unlock · mid-January possible JST burn (unconfirmed) · 01-26/27 FOMC.
